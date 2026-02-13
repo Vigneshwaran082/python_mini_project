@@ -1,0 +1,17 @@
+{
+    "username": "vignesh",
+    "password": "admin",
+    "books": [
+        {
+            "name": "Java 8 Programming Black Book",
+            "author": "Holzner, Steven",
+            "publication_year": 2000
+        },
+        {
+            "name": "Core Python Programming",
+            "author": "Nageswara Rao",
+            "publication_year": 2021
+        }
+    ],
+    "saved_count": 1
+}

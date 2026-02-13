@@ -1,0 +1,7 @@
+
+Core Python Programming|Nageswara Rao|2021
+
+Typescript Programming|vigneshwaran|2006
+
+AI & Machine Learning|Vigneshwaran|2027
+Java 8 Programming black book|Nageswara Rao|2021

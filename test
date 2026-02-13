@@ -1,0 +1,5 @@
+from storage import load_all_books
+
+books  = [loaded_book for loaded_book in  load_all_books()  if "Core Python Programming" == loaded_book.name]
+
+print(books)
